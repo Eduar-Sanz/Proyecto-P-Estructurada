@@ -1,0 +1,150 @@
+1984|George Orwell|978045|0|0
+0000000|1949|12
+Cie|0|0
+n años de soledad|Gabriel García Márquez|978031|0|0
+0000000|1967|8
+Don |0|0
+Quijote de la Mancha|Miguel de Cervantes|978849|0|0
+0000000|1605|5
+El p|0|0
+rincipito|Antoine de Saint-Exupéry|978850|0|0
+0000000|1943|10
+Org|0|0
+ullo y prejuicio|Jane Austen|978014|0|0
+0000000|1813|6
+Crim|0|0
+en y castigo|Fiódor Dostoyevski|978014|0|0
+0000001|1866|7
+La O|0|0
+disea|Homero|978014|0|0
+0000002|-800|4
+La I|0|0
+líada|Homero|978014|0|0
+0000003|-750|4
+Haml|0|0
+et|William Shakespeare|978052|0|0
+0000000|1603|6
+Macb|0|0
+eth|William Shakespeare|978074|0|0
+0000000|1606|5
+La m|0|0
+etamorfosis|Franz Kafka|978849|0|0
+0000001|1915|9
+El p|0|0
+roceso|Franz Kafka|978081|0|0
+0000000|1925|6
+Rayu|0|0
+ela|Julio Cortázar|978844|0|0
+0000000|1963|7
+Ficc|0|0
+iones|Jorge Luis Borges|978031|0|0
+0000001|1944|8
+El A|0|0
+leph|Jorge Luis Borges|978842|0|0
+0000000|1949|7
+Mata|0|0
+r a un ruiseñor|Harper Lee|978006|0|0
+0000000|1960|6
+El g|0|0
+ran Gatsby|F. Scott Fitzgerald|978074|0|0
+0000001|1925|9
+En b|0|0
+usca del tiempo perdido|Marcel Proust|978014|0|0
+0000004|1913|3
+Ulis|0|0
+es|James Joyce|978020|0|0
+0000000|1922|4
+La d|0|0
+ivina comedia|Dante Alighieri|978014|0|0
+0000005|1320|5
+Drá|0|0
+cula|Bram Stoker|978049|0|0
+0000000|1897|7
+Fran|0|0
+kenstein|Mary Shelley|978049|0|0
+0000001|1818|8
+El r|0|0
+etrato de Dorian Gray|Oscar Wilde|978014|0|0
+0000006|1890|6
+Los |1|6415436
+miserables|Victor Hugo|978045|6415520|8
+0000001|1862|5
+Mada|1|0
+me Bovary|Gustave Flaubert|978014|45|6416936
+0000007|1856|4
+Anna|0|1
+Karenina|León Tolstói|978014|2003366475|-1890428073
+0000008|1877|6
+Guer|6417648|32
+ra y paz|León Tolstói|978020|2003646704|48
+0000001|1869|3
+El e|1|2003212504
+xtranjero|Albert Camus|978068|0|6417808
+0000000|1942|7
+La p|6416680|64
+este|Albert Camus|978068|7536748|5439580
+0000001|1947|6
+El t|2|0
+únel|Ernesto Sabato|978950|6419004|32
+0000000|1948|5
+Sobr|1|6417792
+e héroes y tumbas|Ernesto Sabato|978950|66|0
+0000001|1961|4
+La s|2003525361|2004379840
+ombra del viento|Carlos Ruiz Zafón|978841|0|1
+0000000|2001|9
+El c|1|6417792
+ódigo Da Vinci|Dan Brown|978031|3538992|3473456
+0000002|2003|10
+Án|6418552|6419832
+geles y demonios|Dan Brown|978074|131097|6418104
+0000002|2000|8
+Harr|7274563|7602286
+y Potter 1|J.K. Rowling|978075|538443920|538714137
+0000000|1997|12
+Har|13697232|13828306
+ry Potter 2|J.K. Rowling|978075|2004375358|33554434
+0000001|1998|11
+Har|0|0
+ry Potter 3|J.K. Rowling|978075|2003532093|6418880
+0000002|1999|10
+Har|0|0
+ry Potter 4|J.K. Rowling|978075|2|0
+0000003|2000|9
+Harr|0|0
+y Potter 5|J.K. Rowling|978075|2003689123|6419388
+0000004|2003|8
+Harr|6420304|2003646473
+y Potter 6|J.K. Rowling|978075|786432|-1890432693
+0000005|2005|7
+Harr|0|8827696
+y Potter 7|J.K. Rowling|978055|49|2
+0000000|2007|10
+El |8793568|538779676
+señor de los anillos I|J.R.R. Tolkien|978054|245|6420304
+0000000|1954|6
+El s|512|6420288
+eñor de los anillos II|J.R.R. Tolkien|978054|0|0
+0000001|1954|5
+El s|0|0
+eñor de los anillos III|J.R.R. Tolkien|978054|3211312|3473459
+0000002|1955|5
+El h|0|0
+obbit|J.R.R. Tolkien|978055|0|0
+0000001|1937|9
+Jueg|0|0
+o de tronos|George R.R. Martin|978055|4980781|7471204
+0000002|1996|8
+Choq|0|0
+ue de reyes|George R.R. Martin|978055|6421424|2003838952
+0000003|1998|7
+Torm|8394224|4
+enta de espadas|George R.R. Martin|978055|7077996|0
+0000004|2000|6
+Fest|128|8782016
+ín de cuervos|George R.R. Martin|978055|0|2
+0000005|2005|5
+Danz|6422172|2003639728
+a de dragones|George R.R. Martin|978055|2003448585|4199136
+0000006|2011|5|4201920|4199536
+Prueba|Eduar|103897|2019|2
